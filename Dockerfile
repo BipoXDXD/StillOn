@@ -11,7 +11,7 @@
 
 # web e build rodam na arquitetura de quem constrói, e o Go faz o
 # cross-compile: amd64 e arm64 saem sem emulação (D2).
-FROM --platform=$BUILDPLATFORM node:24-alpine@sha256:116b800c3754b440ee0aa3ed2f20f5bf3d99a554bfd9adeea09ea8017f6e85f5 AS web
+FROM --platform=$BUILDPLATFORM node:24-alpine@sha256:deb5d6677935319519001805859a80efb24b45a7e9e291f574809f3b938eba6f AS web
 WORKDIR /src/web
 COPY web/package.json web/package-lock.json ./
 COPY web/vendor/picomatch-4.0.7-backport4.tgz ./vendor/
